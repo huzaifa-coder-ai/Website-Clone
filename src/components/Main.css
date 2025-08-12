@@ -1,0 +1,315 @@
+h1{
+    color: white;
+}
+.wrapper{
+    color: white;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 12rem;
+}
+.left{
+    margin-left: 5rem;
+    width: 600px;
+}
+.left h1{
+    font-size: 4rem;
+}
+.left p{
+    margin-top: 1rem;
+    font-size: 1.3rem;
+}
+.left button{
+    margin: 2rem 2rem;
+    padding: 1rem 1.6rem;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+.left button:hover{
+    background-color: rgb(74, 74, 238);
+    color: white;
+}
+.left i{
+    transform: rotate(40deg);
+    margin-left: 12px;
+    font-weight: 600;
+}
+.right{
+    margin-left: 3rem;
+}
+.right .box{
+    background-color: #CBE1E4;
+    width: 100%;
+    max-width: 230px;
+    padding: 1rem;
+    color: black;
+    border-radius: 24px;
+}
+.box p{
+    margin: 0.2rem;
+    font-weight: 400;
+}
+.box h2{
+    margin: 1rem;
+    font-size: 1.7rem;
+}
+.box button{
+    padding: 0.7rem 1rem;
+    border: none;
+    margin-top: 1rem;
+    outline: none;
+    color: white;
+    background-color: black;
+    border-radius: 30px;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+.box i{
+    margin-right: 7px;
+}
+.pic1{
+    height: 350px;
+    margin-top: 1.4rem;
+    border-radius: 29px;
+    transition: transform 0.1s ease;
+}
+.pic1:hover{
+    transform: scale(1.05);
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+  
+}
+.img-2-section img{
+    width: 330px;
+    height: 566px;
+    border-radius: 30px;
+    margin-left: 1rem;
+    transition: transform 0.1s ease;
+}
+.img-2-section img:hover{
+    transform: scale(1.03);
+}
+.img-2-section{
+    position: relative;
+}
+.img-2-section h2{
+    position: absolute;
+    top: 12px;
+    right: 25px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.img-2-section i{
+    margin-left: 9px;
+    background-color: white;
+    color: black;
+    padding: 0.7rem;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.img-2-section i:hover{
+    background-color: rgb(74, 74, 238);
+    color: white;
+}
+
+
+
+
+
+@media (max-width: 1200px) {
+    .wrapper {
+        margin-top: 8rem;
+    }
+    
+    .left {
+        width: 500px;
+        margin-left: 3rem;
+    }
+    
+    .left h1 {
+        font-size: 3.5rem;
+        /* margin-top: 8rem; */
+    }
+}
+
+@media (max-width: 992px) {
+    .wrapper {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 6rem;
+    }
+    
+    .left {
+        width: 80%;
+        margin-left: 0;
+        text-align: center;
+        margin-bottom: 3rem;
+    }
+    
+    .right {
+        margin-left: 0;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .pic1 {
+        height: 300px;
+    }
+    
+    .img-2-section img {
+        width: 280px;
+        height: 480px;
+    }
+}
+
+@media (max-width: 768px) {
+    .wrapper {
+        margin-top: 5rem;
+    }
+    
+    .left h1 {
+        font-size: 2.8rem;
+    }
+    
+    .left p {
+        font-size: 1.1rem;
+    }
+    
+    
+    .right {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .pic1 {
+        height: 250px;
+        margin-bottom: 2rem;
+    }
+    
+    .img-2-section {
+        margin-bottom: 2rem;
+    }
+    
+    .img-2-section img {
+        width: 100%;
+        max-width: 220px;
+        height: auto;
+        aspect-ratio: 330/566;
+        margin-left: 0;
+    }
+    
+    .flex {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .box h2 {
+        font-size: 1.4rem;
+    }
+    
+    .box button {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .wrapper {
+        margin-top: 4rem;
+    }
+    
+    .left {
+        width: 90%;
+    }
+    
+    .left h1 {
+        font-size: 2.2rem;
+    }
+    
+    .left button {
+        margin: 1rem;
+        padding: 0.8rem 1.2rem;
+        font-size: 1.1rem;
+    }
+    
+    .pic1 {
+        height: 200px;
+    }
+    
+    .right .box {
+        max-width: 180px;
+        padding: 0.8rem;
+    }
+    
+    .img-2-section img {
+        max-width: 160px;
+    }
+    
+    .img-2-section h2 {
+        font-size: 1rem;
+        right: 15px;
+    }
+    
+    .img-2-section i {
+        padding: 0.5rem;
+    }
+}
+@media (max-width: 600px) {
+    .wrapper {
+        margin-top: 4rem;
+        padding: 0 1rem;  
+    }
+
+    .left {
+        width: 100%;  
+        padding: 0 1rem;  
+        margin-bottom: 2rem;
+    }
+
+    .left h1 {
+        font-size: 2.5rem; 
+    }
+
+    .left p {
+        font-size: 1.1rem;
+    }
+
+    .left button {
+        margin: 1.5rem auto; 
+        display: block;  
+    }
+
+    .right {
+        width: 100%;
+        padding: 0 1rem;  
+    }
+
+    .pic1 {
+        width: 100%; 
+        max-width: 100%; 
+        height: auto;  
+        margin: 1rem 0;
+    }
+
+    .right .box {
+        max-width: 100%; 
+        margin: 1rem 0;
+    }
+
+    .img-2-section img {
+        width: 100%; 
+        max-width: 100%;  
+        height: auto;  
+        margin: 1rem 0;
+    }
+
+    .img-2-section h2 {
+        right: 15px;  
+        font-size: 1rem;
+    }
+}

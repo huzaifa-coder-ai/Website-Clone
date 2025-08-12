@@ -1,0 +1,216 @@
+.page1 {
+    width: 100%;
+    min-height: 100vh;  
+    background-color: white;
+    padding: 1rem;  
+}
+
+.wrap {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;  
+}
+
+.left-section {
+    max-width: 600px;
+    margin-top: 5rem;
+    margin-right: 8rem;
+    padding: 1rem;
+}
+
+.left-section .btn {
+    background-color: #F2F5F7;
+    outline: none;
+    border: none;
+    border-radius: 32px;
+    padding: 1rem 1.4rem;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.left-section h1 {
+    font-size: 3rem;
+    color: black;
+    font-weight: 600;
+}
+
+.left-section p {
+    margin: 1rem 0;  
+    color: #5F545A;
+}
+
+.left-section #start {
+    background-color: #000000;
+    outline: none;
+    border: none;
+    border-radius: 32px;
+    padding: 1rem 1.4rem;
+    font-size: 1rem;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 500;
+    margin-right: 12px;
+}
+
+#start:hover {
+    background-color: blue;
+}
+
+.btn-section {
+    gap: 1rem;
+    margin: 2rem 0; 
+    display: flex;
+    flex-wrap: wrap;  
+}
+
+#view {
+    outline: none;
+    border: none;
+    border-radius: 32px;
+    padding: 1rem 1.4rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.left-section i {
+    margin-left: 12px;
+    transform: rotate(45deg);
+}
+
+.right-section {
+    background-image: url(https://i0.wp.com/picjumbo.com/wp-content/uploads/modern-futuristic-abstract-liquid-3d-lines-background-free-image.jpg?w=600&quality=80);
+    width: 500px;
+    margin-top: 5rem;
+    border-radius: 33px;
+    height: 550px;
+    position: relative;
+    background-size: cover;  
+}
+
+#chart-img {
+    width: 370px;
+    position: absolute;
+    top: 15%;
+    left: 15%;
+}
+
+.brands {
+    display: flex;
+    justify-content: center;
+    margin-top: 7rem;
+    gap: 6rem;
+    flex-wrap: wrap;  
+}
+
+.brands h4 {
+    font-size: 1.6rem;
+    font-weight: 500;
+}
+
+.brands i {
+    margin-right: 11px;
+}
+
+.brands h4:nth-child(1) {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+
+@media (max-width: 1200px) {
+    .left-section {
+        margin-right: 4rem;  
+    }
+}
+
+@media (max-width: 992px) {
+    .left-section {
+        margin-right: 2rem;
+        max-width: 500px;
+    }
+
+    .right-section {
+        width: 450px;
+        height: 500px;
+    }
+
+    #chart-img {
+        width: 320px;
+    }
+}
+
+@media (max-width: 768px) {
+    .wrap {
+        flex-direction: column;  
+        align-items: center;
+        gap: 3rem;
+    }
+
+    .left-section {
+        margin-right: 0;
+        margin-top: 3rem;
+        text-align: center; 
+    }
+
+    .btn-section {
+        justify-content: center;
+    }
+
+    .right-section {
+        width: 100%;
+        max-width: 500px;  
+        height: 450px;
+        margin-top: 2rem;
+    }
+
+    #chart-img {
+        width: 280px;
+        left: 10%; 
+    }
+
+    .brands {
+        gap: 3rem;
+        margin-top: 5rem;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .page1 {
+        padding: 1rem 0.5rem;  
+    }
+
+    .left-section {
+        padding: 0 0.5rem;
+    }
+
+    .left-section h1 {
+        font-size: 2.2rem;  
+    }
+
+    .right-section {
+        height: 400px;
+        border-radius: 20px; 
+    }
+
+    #chart-img {
+        width: 220px;
+        top: 20%;
+        left: 50%;
+        transform: translateX(-50%); 
+    }
+
+    .brands {
+        gap: 1.5rem;
+        display: flex;
+        text-align: center;
+        flex-direction: column;
+        margin-top: 3rem;
+    }
+
+    .brands h4 {
+        font-size: 1.2rem;
+    }
+}

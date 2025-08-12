@@ -1,0 +1,382 @@
+.page3 {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+}
+
+.page3 .heading {
+    display: flex;
+    padding-top: 6rem;
+    margin: auto;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 1300px;
+    max-width: 100%;
+    padding: 0 1rem;
+}
+
+.heading h1 {
+    font-size: 3rem;
+    width: 100%;
+    max-width: 800px;
+    color: black;
+}
+
+.heading button {
+    padding: 1.3rem 2.4rem;
+    background-color: black;
+    color: white;
+    margin: auto;
+    border-radius: 40px;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    font-size: 1.1rem;
+    transition: 0.2s ease;
+}
+
+.heading button:hover {
+    background-color: rgb(70, 70, 226);
+}
+
+.heading button i {
+    transform: rotate(45deg);
+    margin-left: 11px;
+}
+
+.col-container {
+    gap: 2rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1400px;
+    margin: 4rem auto;
+}
+
+.detail {
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.detail .first {
+    width: 250px;
+    min-width: 250px;
+}
+
+.detail .first h1 {
+    font-size: 2.5rem;
+    color: black;
+}
+
+.detail .first p {
+    color: black;
+}
+
+.detail p {
+    font-size: 1.2rem;
+    width: 100%;
+    max-width: 850px;
+}
+
+.detail span {
+    display: inline-block;
+    margin-top: 1rem;
+    cursor: default;
+    font-size: 1rem;
+}
+
+span:hover {
+    color: rgb(73, 73, 231);
+}
+
+span i {
+    transform: rotate(45deg);
+    margin-left: 9px;
+}
+
+h5 {
+    width: 200px;
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+
+.img-section {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    max-width: 1400px;
+    margin: 4rem auto;
+    padding: 1rem;
+    flex-wrap: wrap;
+}
+
+.images {
+    display: flex;
+    padding: 1rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.boxes {
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 45vh;
+    position: relative;
+    border-radius: 30px;
+    transition: transform 0.2s ease;
+}
+
+.boxes:nth-child(1) {
+    background-image: url(https://startersites.io/blocksy/investboost/wp-content/uploads/2025/03/home-section-6-column-1-background.webp);
+}
+
+.boxes:nth-child(2) {
+    background-image: url(https://startersites.io/blocksy/investboost/wp-content/uploads/2025/03/home-section-6-column-2-background.webp);
+}
+
+.in-row {
+    display: flex;
+    justify-content: space-around;
+}
+
+.in-row p {
+    background-color: rgb(255, 255, 255);
+    margin-top: 1rem;
+    padding: 0.6rem 2rem;
+    border-radius: 30px;
+    margin-right: 3rem;
+    font-size: 1.1rem;
+}
+
+.in-row i {
+    margin-top: 1rem;
+    background-color: rgb(255, 255, 255);
+    padding: 1rem;
+    border-radius: 50%;
+    transform: rotate(45deg);
+}
+
+.boxes h2 {
+    position: absolute;
+    bottom: 0;
+    padding: 1rem;
+    color: white;
+    font-size: 1.4rem;
+}
+
+.card {
+    background-color: #CBE1E4;
+    padding: 1rem;
+    border-radius: 30px;
+}
+
+.card #graph {
+    font-size: 1.5rem;
+    color: white;
+    background-color: black;
+    padding: 1rem;
+    border-radius: 50%;
+}
+
+.card h3 {
+    padding-top: 7rem;
+    margin: 1rem;
+    font-size: 1.4rem;
+}
+
+.card p {
+    margin: 1rem;
+    color: #555;
+}
+
+.card button {
+    padding: 1rem 2rem;
+    border: none;
+    outline: none;
+    background-color: black;
+    color: white;
+    margin: 1rem;
+    font-size: 1.1rem;
+    border-radius: 30px;
+}
+
+#arr {
+    margin-left: 9px;
+    transform: rotate(44deg);
+}
+
+.boxes:hover {
+    transform: scale(1.03);
+}
+
+.more-info {
+    display: flex;
+    width: 100%;
+    max-width: 1300px;
+    margin: 4rem auto;
+    gap: 2rem;
+    padding: 1rem;
+    flex-wrap: wrap;
+}
+
+.section h2 {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.section p {
+    margin-bottom: 1rem;
+}
+
+.sub-box {
+    display: flex;
+    gap: 2rem;
+    width: 100%;
+    max-width: 1300px;
+    margin: 4rem auto;
+    padding: 1rem;
+    flex-wrap: wrap;
+}
+
+.color {
+    background-color: #CBE1E4;
+    height: 35vh;
+}
+
+.left-box h1 {
+    font-size: 2.4rem;
+    color: black;
+    font-weight: 600;
+}
+
+.left-box .certified {
+    display: flex;
+    margin-top: 1rem;
+    gap: 1rem;
+    font-size: 1.2rem;
+}
+
+.certified i {
+    margin-right: 1rem;
+}
+
+.right-box {
+    margin-left: 0;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 1rem;
+    width: 100%;
+}
+
+.right-box p {
+    font-size: 1.3rem;
+}
+
+.right-box input {
+    padding: 1rem;
+    margin: 0.5rem auto;
+    width: 100%;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    font-size: 1.3rem;
+}
+
+.right-box button {
+    padding: 1rem;
+    margin: auto;
+    width: 100%;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    font-size: 1.3rem;
+    color: white;
+    background-color: black;
+    text-align: center;
+    justify-content: center;
+}
+
+.right-box button:hover {
+    background-color: rgb(78, 78, 255);
+}
+
+.right-box input:focus {
+    outline: 1px solid #555;
+}
+
+@media (max-width: 1200px) {
+    .heading h1 {
+        font-size: 2.5rem;
+    }
+    .boxes {
+        width: 280px;
+        height: 40vh;
+    }
+}
+
+@media (max-width: 992px) {
+    .heading {
+        padding-top: 4rem;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .heading button {
+        margin: 2rem 0 0 0;
+    }
+    .detail {
+        gap: 2rem;
+    }
+    .img-section {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .heading h1 {
+        font-size: 2rem;
+    }
+    .detail .first {
+        width: 100%;
+    }
+    .boxes {
+        width: 100%;
+        max-width: 400px;
+        height: 50vh;
+    }
+    .sub-box {
+        flex-direction: column;
+    }
+    .right-box {
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .heading h1 {
+        font-size: 1.8rem;
+    }
+    .heading button {
+        padding: 1rem 1.5rem;
+        font-size: 1rem;
+    }
+    .detail p {
+        font-size: 1rem;
+    }
+    .boxes h2 {
+        font-size: 1.2rem;
+    }
+    .left-box h1 {
+        font-size: 2rem;
+    }
+    .right-box input,
+    .right-box button {
+        font-size: 1.1rem;
+        display: none;
+    }
+}

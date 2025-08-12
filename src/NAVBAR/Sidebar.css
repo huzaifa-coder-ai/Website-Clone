@@ -1,0 +1,78 @@
+.side-container{
+    background-color: white;
+    position: absolute;
+    color: black;
+    top: 0;
+    right: 0;
+    margin: 1.4rem;
+    border-radius: 30px;
+    width: 500px;
+    z-index: 999;
+    height: 90vh;
+}
+.side-container h1{
+    color: black;
+    font-size: 1.7rem;
+    margin: 3rem 2rem;
+    font-weight: 500;
+}
+.side-container ul{
+    display: flex;
+    flex-direction: column;
+    margin-left: 2rem;
+    gap: 9px;
+}
+.side-container #close{
+    position: absolute;
+    right: 22px;
+    top: 22px;
+    cursor: pointer;
+    font-size: 1.4rem;
+}
+ul .side-links{
+    text-decoration: none;
+    color: black;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+.box2{
+    width: 100%;
+    max-width:450px;
+    background-color: #CBE1E4;
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+    border-radius: 22px;
+}
+#bar{
+    margin: 1rem;
+    padding: 1rem;
+    font-size: 1.4rem;
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    transform: rotate(45deg);
+}
+.box2 h2{
+    margin: 1rem;
+    font-weight: 500;
+}
+.box2 p{
+    margin: 1rem;
+    color: #666;
+}
+.box2 button{
+    padding: 1rem 2rem;
+    margin: 1rem 2rem;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 1.3rem;
+    color: white;
+    background-color: black;
+    border-radius: 33px;
+}
+.box2 button i{
+    margin-left: 11px;
+    transform: rotate(44deg);
+}
